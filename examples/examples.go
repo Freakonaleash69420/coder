@@ -38,6 +38,7 @@ var (
 	//go:embed templates/gcp-windows
 	//go:embed templates/kubernetes
 	//go:embed templates/kubernetes-devcontainer
+	//go:embed templates/libvirt-ubuntu
 	//go:embed templates/nomad-docker
 	//go:embed templates/scratch
 	//go:embed templates/tasks-docker
