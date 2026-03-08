@@ -151,7 +151,7 @@ resource "libvirt_volume" "root" {
   pool           = libvirt_pool.workspace.name
   base_volume_id = libvirt_volume.base.id
   format         = "qcow2"
-  size           = data.coder_parameter.disk_size.value * 1073741824 # GiB to bytes
+  size           = data.coder_parameter.disk_size.value * 1024 * 1024 * 1024 # GiB to bytes
 }
 
 data "template_file" "cloud_init" {
